@@ -3,12 +3,12 @@ const newUser = {
   email: "oksana@test.com",
   password: "Bogdan!2",
   age: 42,
-  acceptedTerms: false,
+  acceptedTerms: true,
 };
-console.log("acceptedTerms:", newUser.acceptedTerms);
+
 if (newUser.firstName === "") {
   console.log("FAIL: first name is required");
-} else if (newUser.email.includes("@") === true) {
+} else if (newUser.email.includes("@") === false) {
   console.log("FAIL: email must contain @");
 } else if (newUser.password.length < 8) {
   console.log("FAIL: password must be at least 8 characters long");
