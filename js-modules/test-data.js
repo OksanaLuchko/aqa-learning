@@ -1,0 +1,1 @@
+export const emails = ["oksana@test.com", "wrong-email", "test@mail"];
